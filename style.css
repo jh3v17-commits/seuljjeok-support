@@ -1,0 +1,6 @@
+body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo",sans-serif;color:#222;background:#f7f5ff;line-height:1.7}
+main{max-width:720px;margin:0 auto;padding:48px 24px 80px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:28px}header img{width:64px;height:64px;border-radius:14px}
+h1{margin:0;font-size:28px}h2{color:#5b3fc4;font-size:19px;margin-top:34px}a{color:#5b3fc4}
+.card{background:#fff;border-radius:14px;padding:6px 22px 18px;box-shadow:0 6px 24px rgba(60,30,140,.08)}
+footer{margin-top:40px;font-size:13px;color:#888}
